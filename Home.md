@@ -3,7 +3,7 @@
 > [Clarice Garcia Borges Demétrio][clarice] &
 > [Eduardo Elias Ribeiro Junior][eduardo]
 
-Visite https://github.com/jreduardo/lce0216/blob/master/README.md para a lista dos materiais.
+Visite [README](https://github.com/jreduardo/lce0216/blob/master/README.md) para a lista dos materiais.
 
 <!--------------------------------------------- -->
 <!-- Links -->
